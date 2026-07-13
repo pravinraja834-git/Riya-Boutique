@@ -246,7 +246,7 @@ ul, ol { list-style: none; }
 
 /* ── Mobile Nav ── */
 .mobile-nav {
-  display: none;
+  display: flex;
   position: fixed;
   inset: 0;
   background: rgba(13, 10, 24, 0.97);
@@ -257,13 +257,17 @@ ul, ol { list-style: none; }
   justify-content: center;
   gap: 32px;
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.4s;
+  transform: translateY(-12px);
+  transition: opacity 0.35s ease, visibility 0.35s ease, transform 0.35s ease;
 }
 
 .mobile-nav.open {
   opacity: 1;
+  visibility: visible;
   pointer-events: all;
+  transform: translateY(0);
 }
 
 .mobile-nav a {

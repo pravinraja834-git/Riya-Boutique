@@ -429,33 +429,11 @@ class ScrollAnimations {
   }
 }
 
-// ── Lenis Smooth Scroll ──
+// ── Smooth Scroll (disabled — using native browser scroll) ──
 class SmoothScroll {
   constructor() {
-    this.lenis = null;
-    this.init();
-  }
-
-  init() {
-    if (typeof Lenis === 'undefined') return;
-
-    this.lenis = new Lenis({
-      duration: 1.4,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      smooth: true,
-      smoothTouch: false,
-    });
-
-    // Integrate with GSAP ScrollTrigger
-    if (window.ScrollTrigger) {
-      this.lenis.on('scroll', window.ScrollTrigger.update);
-    }
-
-    const raf = (time) => {
-      this.lenis.raf(time);
-      requestAnimationFrame(raf);
-    };
-    requestAnimationFrame(raf);
+    // Lenis smooth scroll removed; native browser scroll is used instead.
+    // GSAP ScrollTrigger works fine with native scroll.
   }
 }
 
