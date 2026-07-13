@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Custom Design Studio at Riya Designer Boutique. Design your own luxury outfit step-by-step. Choose fabric, color, neckline, sleeves, embroidery, and request a custom quote.">
+  <title>Custom Design Studio — Riya Designer Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<div id="nav-wrapper"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero" style="min-height:45vh; background: radial-gradient(ellipse at center, rgba(61,43,107,0.5) 0%, transparent 80%);">
+  <div class="page-hero-content container">
+    <div class="section-badge">Co-Creation Studio</div>
+    <h1 style="font-family:var(--font-serif);font-size:clamp(3rem,8vw,7rem);font-weight:300;line-height:1;margin-bottom:16px;">
+      Design <em style="font-style:italic;background:var(--gradient-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Studio</em>
+    </h1>
+    <p style="color:var(--text-secondary);font-size:1rem;max-width:520px;">Take control of your fashion. Step-by-step fabric choice, color coordination, sleeve styles, and embroidery overlays.</p>
+  </div>
+</div>
+
+<!-- INTERACTIVE WIZARD -->
+<section class="page-section" id="custom-studio">
+  <div class="container">
+    <div class="studio-grid-layout">
+
+      <!-- LEFT SIDE: CONFIGURATOR -->
+      <div>
+        <div class="studio-steps">
+          <div class="studio-step active" data-step="0">
+            <div class="step-num">1</div>
+            <span class="step-label">Fabric</span>
+          </div>
+          <div class="studio-step" data-step="1">
+            <div class="step-num">2</div>
+            <span class="step-label">Color</span>
+          </div>
+          <div class="studio-step" data-step="2">
+            <div class="step-num">3</div>
+            <span class="step-label">Neck</span>
+          </div>
+          <div class="studio-step" data-step="3">
+            <div class="step-num">4</div>
+            <span class="step-label">Sleeves</span>
+          </div>
+          <div class="studio-step" data-step="4">
+            <div class="step-num">5</div>
+            <span class="step-label">Embroidery</span>
+          </div>
+          <div class="studio-step" data-step="5">
+            <div class="step-num">6</div>
+            <span class="step-label">Preview</span>
+          </div>
+        </div>
+
+        <!-- Step 1 Content: Fabric -->
+        <div class="studio-content-panel active" id="panel-fabric">
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--gold);">Select Base Fabric</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem;">Choose the base texture for your designer outfit. Real weight & drape will vary.</p>
+          <div class="option-grid">
+            <button class="option-item selected" data-group="fabric" data-value="silk">
+              <div class="option-icon">🧶</div>
+              <span>Raw Silk</span>
+            </button>
+            <button class="option-item" data-group="fabric" data-value="velvet">
+              <div class="option-icon">👑</div>
+              <span>Royal Velvet</span>
+            </button>
+            <button class="option-item" data-group="fabric" data-value="georgette">
+              <div class="option-icon">🍃</div>
+              <span>Georgette</span>
+            </button>
+            <button class="option-item" data-group="fabric" data-value="crepe">
+              <div class="option-icon">🧵</div>
+              <span>Crepe</span>
+            </button>
+          </div>
+          <div style="margin-top: 40px; display: flex; gap: 12px;">
+            <button class="btn btn-primary studio-next">Continue ›</button>
+          </div>
+        </div>
+
+        <!-- Step 2 Content: Color -->
+        <div class="studio-content-panel" id="panel-color">
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--gold);">Select Color Tone</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem;">Choose a vibrant luxury color scheme matching the primary theme.</p>
+          <div class="option-grid">
+            <button class="option-item selected" data-group="color" data-value="purple">
+              <div style="width:24px; height:24px; border-radius:50%; background:#22173D; margin:0 auto 10px; border:1px solid rgba(255,255,255,0.4);"></div>
+              <span>Deep Purple</span>
+            </button>
+            <button class="option-item" data-group="color" data-value="gold">
+              <div style="width:24px; height:24px; border-radius:50%; background:#D4AF37; margin:0 auto 10px; border:1px solid rgba(255,255,255,0.4);"></div>
+              <span>Royal Gold</span>
+            </button>
+            <button class="option-item" data-group="color" data-value="red">
+              <div style="width:24px; height:24px; border-radius:50%; background:#8b0000; margin:0 auto 10px; border:1px solid rgba(255,255,255,0.4);"></div>
+              <span>Crimson Red</span>
+            </button>
+            <button class="option-item" data-group="color" data-value="ivory">
+              <div style="width:24px; height:24px; border-radius:50%; background:#FAF7F0; margin:0 auto 10px; border:1px solid rgba(0,0,0,0.2);"></div>
+              <span>Elegant Ivory</span>
+            </button>
+          </div>
+          <div style="margin-top: 40px; display: flex; gap: 12px;">
+            <button class="btn btn-ghost studio-prev">‹ Back</button>
+            <button class="btn btn-primary studio-next">Continue ›</button>
+          </div>
+        </div>
+
+        <!-- Step 3 Content: Neckline -->
+        <div class="studio-content-panel" id="panel-neck">
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--gold);">Choose Neckline Style</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem;">Neck design plays a crucial role in overall appearance & jewelry display.</p>
+          <div class="option-grid">
+            <button class="option-item selected" data-group="neck" data-value="round">
+              <div class="option-icon">⭕</div>
+              <span>Round Neck</span>
+            </button>
+            <button class="option-item" data-group="neck" data-value="v-neck">
+              <div class="option-icon">▽</div>
+              <span>V-Neck</span>
+            </button>
+            <button class="option-item" data-group="neck" data-value="boat">
+              <div class="option-icon">🚢</div>
+              <span>Boat Neck</span>
+            </button>
+            <button class="option-item" data-group="neck" data-value="highneck">
+              <div class="option-icon">🧣</div>
+              <span>High Neck</span>
+            </button>
+          </div>
+          <div style="margin-top: 40px; display: flex; gap: 12px;">
+            <button class="btn btn-ghost studio-prev">‹ Back</button>
+            <button class="btn btn-primary studio-next">Continue ›</button>
+          </div>
+        </div>
+
+        <!-- Step 4 Content: Sleeves -->
+        <div class="studio-content-panel" id="panel-sleeve">
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--gold);">Select Sleeves</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem;">Adjust matching arm cover length and custom drape patterns.</p>
+          <div class="option-grid">
+            <button class="option-item selected" data-group="sleeve" data-value="full">
+              <div class="option-icon">📏</div>
+              <span>Full Sleeves</span>
+            </button>
+            <button class="option-item" data-group="sleeve" data-value="half">
+              <div class="option-icon">📐</div>
+              <span>Half Sleeves</span>
+            </button>
+            <button class="option-item" data-group="sleeve" data-value="sleeveless">
+              <div class="option-icon">💪</div>
+              <span>Sleeveless</span>
+            </button>
+            <button class="option-item" data-group="sleeve" data-value="puff">
+              <div class="option-icon">☁️</div>
+              <span>Elbow Puff</span>
+            </button>
+          </div>
+          <div style="margin-top: 40px; display: flex; gap: 12px;">
+            <button class="btn btn-ghost studio-prev">‹ Back</button>
+            <button class="btn btn-primary studio-next">Continue ›</button>
+          </div>
+        </div>
+
+        <!-- Step 5 Content: Embroidery -->
+        <div class="studio-content-panel" id="panel-embroidery">
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--gold);">Select Embroidery Overlay</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem;">Add character and detailed handiwork to your custom design creation.</p>
+          <div class="option-grid">
+            <button class="option-item selected" data-group="embroidery" data-value="aari">
+              <div class="option-icon">🪡</div>
+              <span>Aari Handwork</span>
+            </button>
+            <button class="option-item" data-group="embroidery" data-value="zardozi">
+              <div class="option-icon">🌟</div>
+              <span>Zardozi Gold</span>
+            </button>
+            <button class="option-item" data-group="embroidery" data-value="pearls">
+              <div class="option-icon">💎</div>
+              <span>Beads & Pearls</span>
+            </button>
+            <button class="option-item" data-group="embroidery" data-value="minimal">
+              <div class="option-icon">◆</div>
+              <span>Simple Border</span>
+            </button>
+          </div>
+          <div style="margin-top: 40px; display: flex; gap: 12px;">
+            <button class="btn btn-ghost studio-prev">‹ Back</button>
+            <button class="btn btn-primary studio-next">Continue ›</button>
+          </div>
+        </div>
+
+        <!-- Step 6 Content: Preview & Request Quote -->
+        <div class="studio-content-panel" id="panel-preview">
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--gold);">Verify & Request Quote</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem; margin-bottom: 24px;">Please review your choices on the right. Once satisfied, click request quote to send selections directly to our designer team via WhatsApp.</p>
+          <button class="btn btn-primary" id="btn-studio-submit" style="width: 100%; justify-content: center;" onclick="
+            const s = window.studioInstance ? window.studioInstance.selections : {};
+            const text = 'Hello Riya Designer Boutique! I have designed an outfit in your Custom Studio.%0A%0A*Selections:*%0A- Fabric: ' + (s.fabric || 'Raw Silk') + '%0A- Color: ' + (s.color || 'Deep Purple') + '%0A- Neck: ' + (s.neck || 'Round Neck') + '%0A- Sleeves: ' + (s.sleeve || 'Full Sleeves') + '%0A- Embroidery: ' + (s.embroidery || 'Aari Handwork') + '%0A%0APlease get back to me with pricing and options.';
+            window.open('https://wa.me/919876543210?text=' + text, '_blank');
+          ">
+            ✦ Submit & Request Quote via WhatsApp
+          </button>
+          <div style="margin-top: 24px; display: flex; gap: 12px;">
+            <button class="btn btn-ghost studio-prev">‹ Edit Selections</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE: LIVE PREVIEW -->
+      <div class="studio-preview-panel">
+        <h3 style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--gold); margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.1em;">
+          Live Silhouette
+        </h3>
+        <div id="studio-preview">
+          <!-- Loaded dynamically by main.js CustomStudio -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="footer-wrapper"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    window.studioInstance = new CustomStudio();
+  });
+</script>
+</body>
+</html>
